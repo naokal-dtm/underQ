@@ -1,7 +1,7 @@
 /* クイズプレイヤー Service Worker
    ★ index.html などを更新して公開するときは、下の VER を必ず書き換えること
      （sw.js の中身が変わると、ユーザーのアプリが「新しいバージョンがあります」と表示する） */
-const VER="2026.11.27-1";
+const VER="2026.11.27-2";
 const CACHE="quiz-player-"+VER;
 const FILES=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","icon-maskable-512.png","apple-touch-icon.png"];
 self.addEventListener("install",e=>{
